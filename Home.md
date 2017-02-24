@@ -18,4 +18,4 @@ in
     `],`
 `]`
 
-add 'version' element : 'version'=>\dlds\metronic\Metronic::VERSION_X, // X = 1 to 7
+add '**version**' element : 'version'=>\dlds\metronic\Metronic::VERSION_X, // X = 1 to 7
